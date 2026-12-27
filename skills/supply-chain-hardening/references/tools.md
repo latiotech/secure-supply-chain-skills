@@ -25,6 +25,7 @@ Companion to the [Supply Chain Security Checklist](checklist.md). Open source an
 | [Artifactory](https://jfrog.com/artifactory/) | Paid (OSS edition available) | Universal artifact repository with proxy caching and access control |
 | [Nexus Repository](https://www.sonatype.com/products/sonatype-nexus-repository) | Paid (Community edition free) | Artifact repository manager; the other major Artifactory competitor |
 | [Cloudsmith](https://cloudsmith.com/) | Freemium | Cloud-native artifact management; free for open source projects |
+| [Depot Packages](https://depot.dev/docs/packages/overview) | Paid | Hosted private registries and upstream proxies for 13 formats; optional rules block versions with OSV.dev malware or vulnerability advisories and hold back new releases for a set time |
 | [Verdaccio](https://github.com/verdaccio/verdaccio) | OSS | Lightweight Node.js private npm proxy registry you can self-host |
 | [GitHub Packages](https://docs.github.com/en/packages) | Freemium | GitHub-integrated registry; free for public packages |
 | [Chainguard Libraries](https://www.chainguard.dev/libraries) | Paid | Source-built, SLSA L3 package registry for Java/Python/JS; blocks 98%+ of malware by only including packages with verified, buildable source |
